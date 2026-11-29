@@ -1,0 +1,44 @@
+
+body {
+margin: 0;
+background-color: rgb(227, 228, 225);
+}
+.logo{
+  mix-blend-mode: multiply;
+}
+.image-background{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 100px;
+  align-items: center;
+  background-image: url(images/Simple\ Flower\ Phone\ Wallpaper\ \(1\).png);
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.main-foto{
+  border-radius: 200px 139px 19px 139px;
+  -moz-border-radius: 200px 139px 19px 139px;
+  -webkit-border-radius: 200px 139px 19px 139px;
+  border: 0px solid #000000;
+  width: clamp(200px, 450px, 350px);
+  margin-top: 10px;
+}
+.text-image-background{
+  width: clamp(300px, 550px, 450px);
+  text-align: center;
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+#recommended{
+  margin: 0;
+  padding: 75px;
+}
+.card-img-top{
+  height: 300px;
+  object-fit: cover;
+  object-position: 0 1px;
+}

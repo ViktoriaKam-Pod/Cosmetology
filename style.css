@@ -42,3 +42,20 @@ background-color: rgb(227, 228, 225);
   object-fit: cover;
   object-position: 0 1px;
 }
+.main-header{
+  margin-top: 50px;
+  text-align: center;
+}
+.btn{
+  margin-right: 10px;
+}
+
+
+@media all and (max-width:500px) {
+  .image-background {
+    padding: 0;
+  }
+  .text-image-background{
+    margin-top: 100px;
+  }
+}

@@ -49,7 +49,9 @@ background-color: rgb(227, 228, 225);
 .btn{
   margin-right: 10px;
 }
-
+.price-header{
+  text-align: center;
+}
 
 @media all and (max-width:500px) {
   .image-background {

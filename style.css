@@ -56,12 +56,15 @@ background-color: rgb(227, 228, 225);
   width: 16px;
   height: 16px;
 }
-h6{
+.phone{
   color: #000000;
+  text-decoration: none;
+  margin-top: 15px;
 }
 a{
   text-decoration: none;
 }
+
 
 @media all and (max-width:500px) {
   .image-background {
@@ -70,7 +73,4 @@ a{
   .text-image-background{
     margin-top: 100px;
   }
-}
-h6{
-  font-size: small;
 }

@@ -52,6 +52,16 @@ background-color: rgb(227, 228, 225);
 .price-header{
   text-align: center;
 }
+.icon-phone-call{
+  width: 16px;
+  height: 16px;
+}
+h6{
+  color: #000000;
+}
+a{
+  text-decoration: none;
+}
 
 @media all and (max-width:500px) {
   .image-background {
@@ -60,4 +70,7 @@ background-color: rgb(227, 228, 225);
   .text-image-background{
     margin-top: 100px;
   }
+}
+h6{
+  font-size: small;
 }

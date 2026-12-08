@@ -59,10 +59,17 @@ background-color: rgb(227, 228, 225);
 .phone{
   color: #000000;
   text-decoration: none;
-  margin-top: 15px;
 }
 a{
   text-decoration: none;
+}
+.icon-img{
+  width: 32px;
+  height: 32px;
+}
+.icon-telephone{
+  width: 16px;
+  height: 16px;
 }
 
 

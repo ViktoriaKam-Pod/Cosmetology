@@ -75,19 +75,22 @@ a{
   width: 20rem;
 }
 .img-cosmetolog{
-  height: 508px; 
+  height: 526px; 
   object-fit: cover;
 }
 @media all and (max-width:630px){
   .col-style{
     width: 450px;
-    height: 740px;
+    height: 780px;
     padding: 0px;
     margin-bottom: 50px;
 
   }
   .img-cosmetolog{
     height: 720px;
+  }
+  .card-body{
+    padding: 0px;
   }
 }
 @media all and (max-width:500px) {

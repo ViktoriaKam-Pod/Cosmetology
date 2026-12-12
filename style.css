@@ -71,8 +71,25 @@ a{
   width: 16px;
   height: 16px;
 }
+.col-style{
+  width: 20rem;
+}
+.img-cosmetolog{
+  height: 508px; 
+  object-fit: cover;
+}
+@media all and (max-width:630px){
+  .col-style{
+    width: 450px;
+    height: 740px;
+    padding: 0px;
+    margin-bottom: 50px;
 
-
+  }
+  .img-cosmetolog{
+    height: 720px;
+  }
+}
 @media all and (max-width:500px) {
   .image-background {
     padding: 0;

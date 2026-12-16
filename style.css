@@ -73,6 +73,7 @@ a{
 }
 .col-style{
   width: 20rem;
+  height: 780px;
 }
 .img-cosmetolog{
   height: 526px; 
@@ -100,4 +101,7 @@ a{
   .text-image-background{
     margin-top: 100px;
   }
+  .location{
+        width: 250px;
+    }
 }
